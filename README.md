@@ -1,8 +1,11 @@
-# 254-uml-usecase-ludoBulle
+# 🧩 Module 254 — Exercice LudoBulle
 Exercice de récapitulation des diagrammes Use-Case
 
-## Consignes
-
+## 🎯 Consignes
+Cet exercice a pour buts :
+1) Réviser les éléments des diagrammes Use-Case
+2) Se familiariser avec l'utilisation de GitHub Classroom
+   
 En 15 minutes, individuellement , dessinez le diagramme de cas d'utilisation de la ludothèque à partir du récit du client.
 
 | Temps | Étape |
@@ -15,7 +18,7 @@ En 15 minutes, individuellement , dessinez le diagramme de cas d'utilisation de 
 
 Matériel : Travail à réaliser avec Visio
 
-## Scénario : la ludothèque « LudoBulle »
+## 📋 Scénario : la ludothèque « LudoBulle »
 
 Madame Rossier, responsable de la ludothèque LudoBulle, vous explique ce qu'elle attend de sa nouvelle application :
 
@@ -31,7 +34,7 @@ Madame Rossier, responsable de la ludothèque LudoBulle, vous explique ce qu'ell
 >
 > Ah, et Lucas, notre ludothécaire, est lui-même membre : il emprunte souvent des jeux pour ses enfants ! »
 
-## Travail demandé
+## 🛠️ Travail demandé
 
 1. Listez les **acteurs** du système. Indiquez lequel est un acteur secondaire.
 2. Listez les **cas d'utilisation** (verbe à l'infinitif, environ 10 cas).
@@ -41,4 +44,8 @@ Madame Rossier, responsable de la ludothèque LudoBulle, vous explique ce qu'ell
 
 Indice : deux éléments du texte ne sont **pas** des acteurs. Lesquels, et pourquoi ?
 
+## 📦Travail à rendre
+La convention de nommage du fichier à rendre est **254_UCludoBulle_NOM.vsdx** →(Le nom est en capital)
+
+Exemple : **254_UCludoBulle_DUMAS.vsdx**
 
